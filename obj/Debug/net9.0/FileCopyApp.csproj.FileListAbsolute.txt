@@ -1,0 +1,198 @@
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/FileCopyApp
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/FileCopyApp.deps.json
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/FileCopyApp.runtimeconfig.json
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/FileCopyApp.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/FileCopyApp.pdb
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/Avalonia.Base.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/Avalonia.Controls.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/Avalonia.DesignerSupport.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/Avalonia.Dialogs.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/Avalonia.Markup.Xaml.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/Avalonia.Markup.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/Avalonia.Metal.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/Avalonia.MicroCom.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/Avalonia.OpenGL.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/Avalonia.Vulkan.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/Avalonia.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/Avalonia.Controls.ColorPicker.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/Avalonia.Controls.DataGrid.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/Avalonia.Desktop.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/Avalonia.Diagnostics.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/Avalonia.Fonts.Inter.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/Avalonia.FreeDesktop.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/Avalonia.Native.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/Avalonia.Remote.Protocol.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/Avalonia.Skia.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/Avalonia.Themes.Fluent.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/Avalonia.Themes.Simple.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/Avalonia.Win32.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/Avalonia.X11.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/HarfBuzzSharp.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/MicroCom.Runtime.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/SkiaSharp.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/Tmds.DBus.Protocol.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/runtimes/win-arm64/native/av_libglesv2.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/runtimes/win-x64/native/av_libglesv2.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/runtimes/win-x86/native/av_libglesv2.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/runtimes/osx/native/libAvaloniaNative.dylib
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/runtimes/linux-arm/native/libHarfBuzzSharp.so
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/runtimes/linux-arm64/native/libHarfBuzzSharp.so
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/runtimes/linux-musl-x64/native/libHarfBuzzSharp.so
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/runtimes/linux-x64/native/libHarfBuzzSharp.so
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/runtimes/osx/native/libHarfBuzzSharp.dylib
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/runtimes/win-arm64/native/libHarfBuzzSharp.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/runtimes/win-x64/native/libHarfBuzzSharp.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/runtimes/win-x86/native/libHarfBuzzSharp.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/runtimes/linux-arm/native/libSkiaSharp.so
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/runtimes/linux-arm64/native/libSkiaSharp.so
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/runtimes/linux-musl-x64/native/libSkiaSharp.so
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/runtimes/linux-x64/native/libSkiaSharp.so
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/runtimes/osx/native/libSkiaSharp.dylib
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/runtimes/win-arm64/native/libSkiaSharp.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/runtimes/win-x64/native/libSkiaSharp.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/bin/Debug/net9.0/runtimes/win-x86/native/libSkiaSharp.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/obj/Debug/net9.0/FileCopyApp.csproj.AssemblyReference.cache
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/obj/Debug/net9.0/Avalonia/Resources.Inputs.cache
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/obj/Debug/net9.0/Avalonia/resources
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/obj/Debug/net9.0/FileCopyApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/obj/Debug/net9.0/FileCopyApp.AssemblyInfoInputs.cache
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/obj/Debug/net9.0/FileCopyApp.AssemblyInfo.cs
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/obj/Debug/net9.0/FileCopyApp.csproj.CoreCompileInputs.cache
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/obj/Debug/net9.0/Avalonia/FileCopyApp.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/obj/Debug/net9.0/Avalonia/FileCopyApp.pdb
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/obj/Debug/net9.0/refint/Avalonia/FileCopyApp.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/obj/Debug/net9.0/FileCopy.0786B068.Up2Date
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/obj/Debug/net9.0/FileCopyApp.genruntimeconfig.cache
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/FileCopyApp/obj/Debug/net9.0/ref/FileCopyApp.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/FileCopyApp
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/FileCopyApp.deps.json
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/FileCopyApp.runtimeconfig.json
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/FileCopyApp.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/FileCopyApp.pdb
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Base.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Controls.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.DesignerSupport.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Dialogs.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Markup.Xaml.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Markup.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Metal.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.MicroCom.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.OpenGL.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Vulkan.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Controls.ColorPicker.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Controls.DataGrid.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Desktop.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Diagnostics.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Fonts.Inter.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.FreeDesktop.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Native.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Remote.Protocol.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Skia.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Themes.Fluent.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Themes.Simple.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Win32.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.X11.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/HarfBuzzSharp.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/MicroCom.Runtime.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/SkiaSharp.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/Tmds.DBus.Protocol.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/win-arm64/native/av_libglesv2.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/win-x64/native/av_libglesv2.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/win-x86/native/av_libglesv2.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/osx/native/libAvaloniaNative.dylib
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/linux-arm/native/libHarfBuzzSharp.so
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/linux-arm64/native/libHarfBuzzSharp.so
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/linux-musl-x64/native/libHarfBuzzSharp.so
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/linux-x64/native/libHarfBuzzSharp.so
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/osx/native/libHarfBuzzSharp.dylib
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/win-arm64/native/libHarfBuzzSharp.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/win-x64/native/libHarfBuzzSharp.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/win-x86/native/libHarfBuzzSharp.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/linux-arm/native/libSkiaSharp.so
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/linux-arm64/native/libSkiaSharp.so
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/linux-musl-x64/native/libSkiaSharp.so
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/linux-x64/native/libSkiaSharp.so
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/osx/native/libSkiaSharp.dylib
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/win-arm64/native/libSkiaSharp.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/win-x64/native/libSkiaSharp.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/win-x86/native/libSkiaSharp.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/obj/Debug/net9.0/FileCopyApp.csproj.AssemblyReference.cache
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/obj/Debug/net9.0/Avalonia/Resources.Inputs.cache
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/obj/Debug/net9.0/Avalonia/resources
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/obj/Debug/net9.0/FileCopyApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/obj/Debug/net9.0/FileCopyApp.AssemblyInfoInputs.cache
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/obj/Debug/net9.0/FileCopyApp.AssemblyInfo.cs
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/obj/Debug/net9.0/FileCopyApp.csproj.CoreCompileInputs.cache
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/obj/Debug/net9.0/Avalonia/FileCopyApp.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/obj/Debug/net9.0/Avalonia/FileCopyApp.pdb
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/obj/Debug/net9.0/refint/Avalonia/FileCopyApp.dll
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/obj/Debug/net9.0/FileCopy.0786B068.Up2Date
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/obj/Debug/net9.0/FileCopyApp.genruntimeconfig.cache
+/Users/onetime/Desktop/ALL LABS KBK/setevoe i sestemnoe/Lab 2/FileCopyApp/obj/Debug/net9.0/ref/FileCopyApp.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/FileCopyApp
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/FileCopyApp.deps.json
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/FileCopyApp.runtimeconfig.json
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/FileCopyApp.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/FileCopyApp.pdb
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Base.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Controls.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.DesignerSupport.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Dialogs.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Markup.Xaml.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Markup.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Metal.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.MicroCom.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.OpenGL.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Vulkan.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Controls.ColorPicker.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Controls.DataGrid.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Desktop.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Diagnostics.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Fonts.Inter.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.FreeDesktop.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Native.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Remote.Protocol.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Skia.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Themes.Fluent.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Themes.Simple.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.Win32.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/Avalonia.X11.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/HarfBuzzSharp.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/MicroCom.Runtime.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/SkiaSharp.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/Tmds.DBus.Protocol.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/win-arm64/native/av_libglesv2.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/win-x64/native/av_libglesv2.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/win-x86/native/av_libglesv2.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/osx/native/libAvaloniaNative.dylib
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/linux-arm/native/libHarfBuzzSharp.so
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/linux-arm64/native/libHarfBuzzSharp.so
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/linux-musl-x64/native/libHarfBuzzSharp.so
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/linux-x64/native/libHarfBuzzSharp.so
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/osx/native/libHarfBuzzSharp.dylib
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/win-arm64/native/libHarfBuzzSharp.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/win-x64/native/libHarfBuzzSharp.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/win-x86/native/libHarfBuzzSharp.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/linux-arm/native/libSkiaSharp.so
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/linux-arm64/native/libSkiaSharp.so
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/linux-musl-x64/native/libSkiaSharp.so
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/linux-x64/native/libSkiaSharp.so
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/osx/native/libSkiaSharp.dylib
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/win-arm64/native/libSkiaSharp.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/win-x64/native/libSkiaSharp.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/bin/Debug/net9.0/runtimes/win-x86/native/libSkiaSharp.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/obj/Debug/net9.0/FileCopyApp.csproj.AssemblyReference.cache
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/obj/Debug/net9.0/Avalonia/Resources.Inputs.cache
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/obj/Debug/net9.0/Avalonia/resources
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/obj/Debug/net9.0/FileCopyApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/obj/Debug/net9.0/FileCopyApp.AssemblyInfoInputs.cache
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/obj/Debug/net9.0/FileCopyApp.AssemblyInfo.cs
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/obj/Debug/net9.0/FileCopyApp.csproj.CoreCompileInputs.cache
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/obj/Debug/net9.0/Avalonia/FileCopyApp.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/obj/Debug/net9.0/Avalonia/FileCopyApp.pdb
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/obj/Debug/net9.0/refint/Avalonia/FileCopyApp.dll
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/obj/Debug/net9.0/FileCopy.0786B068.Up2Date
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/obj/Debug/net9.0/FileCopyApp.genruntimeconfig.cache
+/Users/onetime/Desktop/setevoe i sestemnoe 3/Lab 2/FileCopyApp/obj/Debug/net9.0/ref/FileCopyApp.dll

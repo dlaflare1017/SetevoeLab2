@@ -1,0 +1,31 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="FileCopyApp.MainWindow"
+        Title="File Copy App"
+        Width="600" Height="400">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="Auto"/>
+        </Grid.ColumnDefinitions>
+
+        <TextBox Name="SourcePath" Grid.Row="0" Grid.Column="0" Margin="5" Watermark="Выберите исходный файл"/>
+        <Button Name="BrowseSourceButton" Grid.Row="0" Grid.Column="1" Margin="5" Content="Обзор" Click="BrowseSourceButton_OnClick"/>
+
+        <TextBox Name="DestinationPath" Grid.Row="1" Grid.Column="0" Margin="5" Watermark="Выберите путь назначения"/>
+        <Button Name="BrowseDestinationButton" Grid.Row="1" Grid.Column="1" Margin="5" Content="Обзор" Click="BrowseDestinationButton_OnClick"/>
+
+        <TextBox Name="ThreadsInput" Grid.Row="2" Grid.Column="0" Margin="5" Watermark="Введите количество потоков"/>
+
+        <ProgressBar Name="ProgressBar" Grid.Row="3" Grid.Column="0" Grid.ColumnSpan="2" Margin="5" Minimum="0" Maximum="100"/>
+
+        <Button Name="StartButton" Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="2" Margin="5" Content="Начать копирование" Click="StartButton_OnClick"/>
+    </Grid>
+</Window>
